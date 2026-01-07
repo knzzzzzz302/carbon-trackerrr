@@ -1,0 +1,9 @@
+#start le front end#
+
+cd /home/kenzi/Téléchargements/carbontracker/web
+   npm run dev
+
+
+
+      cd /home/kenzi/Téléchargements/carbontracker/services/api
+   go run .
